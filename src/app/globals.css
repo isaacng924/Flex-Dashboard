@@ -12,15 +12,85 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+body {
+  background: #ffffff;
+  color: #171717;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Ensure text elements have proper contrast */
+h1, h2, h3, h4, h5, h6 {
+  color: #111827 !important;
+}
+
+p, div:not(button):not(.bg-blue-600):not(.bg-green-600):not(.bg-purple-600), span:not(button *) {
+  color: #374151;
+}
+
+/* Preserve button text colors */
+button.bg-blue-600,
+button.bg-blue-600 *,
+.bg-blue-600.text-white,
+.bg-blue-600 .text-white,
+button.text-white,
+a.bg-blue-600,
+a.bg-blue-600 * {
+  color: white !important;
+}
+
+button.bg-gray-600,
+button.bg-gray-600 *,
+.bg-gray-600.text-white,
+.bg-gray-600 .text-white {
+  color: white !important;
+}
+
+button.border,
+button.border *,
+.border.text-gray-700,
+.border .text-gray-700 {
+  color: #374151 !important;
+}
+
+/* Blue background sections with white text */
+.bg-blue-600,
+.bg-blue-600 h1,
+.bg-blue-600 h2,
+.bg-blue-600 h3,
+.bg-blue-600 h4,
+.bg-blue-600 h5,
+.bg-blue-600 h6,
+.bg-blue-600 p {
+  color: white !important;
+}
+
+/* Blue-100 text on blue backgrounds */
+.bg-blue-600 .text-blue-100,
+.text-blue-100 {
+  color: #dbeafe !important;
+}
+
+/* White background buttons with blue text */
+button.bg-white,
+button.bg-white *,
+.bg-white.text-blue-600,
+.bg-white .text-blue-600 {
+  color: #2563eb !important;
+}
+
+/* Ensure proper text colors for specific classes */
+.text-gray-900 {
+  color: #111827 !important;
+}
+
+.text-gray-700 {
+  color: #374151 !important;
+}
+
+.text-gray-600 {
+  color: #4b5563 !important;
+}
+
+.text-gray-500 {
+  color: #6b7280 !important;
 }
